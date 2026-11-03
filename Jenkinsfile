@@ -11,7 +11,7 @@ pythonPipeline {
   package_name = 'pywig'
   wipeout_workspace = true
   wheel_repo = 'python-packages-public'
-  python_version = ['3.6']
+  python_version = ['3.12']
   run_tests = true
   create_tag_job = true
 }
