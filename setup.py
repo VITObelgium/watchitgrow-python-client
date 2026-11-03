@@ -5,6 +5,7 @@ with open('pywig/_version.py') as fp:
     exec(fp.read(), _version)
 
 tests_require = ['pytest>=7.4']
+session_require = ['keyring', 'filelock']
 
 name = 'pywig'
 setup(name=name,
@@ -25,6 +26,7 @@ setup(name=name,
           "": ["**/*.conf"],
       },
       extras_require={
-          "dev": tests_require + []
+          "dev": tests_require + session_require,
+          "session": session_require,
       },
       )
