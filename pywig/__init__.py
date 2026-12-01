@@ -29,6 +29,18 @@ class Wig:
         """
         self._auth.authenticate_basic(username=username, password=password)
 
+    def authenticate_device(self, cache: bool = False):
+        """Sign in in your browser using the displayed link and device code.
+
+        Waits until authorization succeeds, is denied, or expires.
+        Set cache=True to reuse a refresh token saved in the OS keyring.
+        """
+        self._auth.authenticate_device(cache=cache)
+
+    def clear_cached_session(self):
+        """Remove the locally saved device session for this client."""
+        self._auth.clear_cached_session()
+
     def get_field_details(self, id) -> Field:
         """Retrieve a field based on its ID
 

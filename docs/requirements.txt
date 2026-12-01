@@ -3,7 +3,7 @@ sphinx-autodoc-typehints
 sphinx-copybutton
 sphinx-design
 
-shapely
+shapely>=2.0.4
 requests
 requests-auth>=5.3.0
 humanfriendly
